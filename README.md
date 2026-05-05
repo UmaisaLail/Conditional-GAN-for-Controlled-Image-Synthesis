@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-I am a **Computer Science student and AI enthusiast** focused on building intelligent systems using modern deep learning techniques.
+I am a **student and AI enthusiast** focused on building intelligent systems using modern deep learning techniques.
 
 I enjoy developing **end-to-end machine learning solutions**, from model design and training to deployment in real-world applications.
 
